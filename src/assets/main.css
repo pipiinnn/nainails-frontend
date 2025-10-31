@@ -1,0 +1,22 @@
+:root {
+  --color-primary-red: #FF8F8F;
+  --color-secondary-yellow: #FFF1CB;
+  --color-tertiary-blue: #C2E2FA;
+  --color-quaternary-purple: #B7A3E3; /* Warna dominan ungu dari logo */
+  --color-text-dark: #333333;
+  --color-text-light: #f4f4f4;
+  --color-success: #4CAF50; /* Untuk slot yang tersedia */
+  --color-danger: #F44336; /* Untuk slot yang tidak tersedia */
+}
+
+body {
+  min-height: 100vh;
+  color: var(--color-text-dark);
+  background: var(--color-background-primary); /* Akan kita definisikan di App.vue atau global */
+  line-height: 1.6;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  font-size: 15px;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
